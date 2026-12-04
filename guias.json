@@ -26,5 +26,12 @@
     "descripcion": "Aprende a traducir textos con IA de forma que suenen naturales y conserven el estilo original, con prompts concretos y ejemplos reales.",
     "categoria": "Idiomas",
     "fecha": "2026-11-21"
+  },
+  {
+    "slug": "explicar-conceptos-complejos-con-ia",
+    "titulo": "Explicar conceptos con IA: guía práctica",
+    "descripcion": "Aprende a pedirle a la IA que explique conceptos difíciles desde cero con ejemplos concretos y comprueba que realmente lo has entendido.",
+    "categoria": "Educación",
+    "fecha": "2026-12-04"
   }
 ]
