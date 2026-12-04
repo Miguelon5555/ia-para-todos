@@ -33,5 +33,12 @@
     "descripcion": "Aprende a pedirle a la IA que explique conceptos difíciles desde cero con ejemplos concretos y comprueba que realmente lo has entendido.",
     "categoria": "Educación",
     "fecha": "2026-12-04"
+  },
+  {
+    "slug": "generar-codigo-con-ia-con-comentarios",
+    "titulo": "Genera código con IA que puedas entender",
+    "descripcion": "Aprende a pedirle a la IA código con comentarios útiles, aunque no seas programador. Con ejemplos reales y advertencias honestas.",
+    "categoria": "Programación",
+    "fecha": "2026-12-04"
   }
 ]

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KPVZG4K6');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Genera código con IA que puedas entender | IA para todos</title>
+  <meta name="description" content="Aprende a pedirle a la IA código con comentarios útiles, aunque no seas programador. Con ejemplos reales y advertencias honestas." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://iaforall.netlify.app/prompts/generar-codigo-con-ia-con-comentarios/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://iaforall.netlify.app/prompts/generar-codigo-con-ia-con-comentarios/" />
+  <meta property="og:title" content="Genera código con IA que puedas entender" />
+  <meta property="og:description" content="Aprende a pedirle a la IA código con comentarios útiles, aunque no seas programador. Con ejemplos reales y advertencias honestas." />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="IA para todos" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Genera código con IA que puedas entender" />
+  <meta name="twitter:description" content="Aprende a pedirle a la IA código con comentarios útiles, aunque no seas programador. Con ejemplos reales y advertencias honestas." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Genera código con IA que puedas entender", "description": "Aprende a pedirle a la IA código con comentarios útiles, aunque no seas programador. Con ejemplos reales y advertencias honestas.", "inLanguage": "es", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "mainEntityOfPage": "https://iaforall.netlify.app/prompts/generar-codigo-con-ia-con-comentarios/", "author": {"@type": "Organization", "name": "IA para todos"}, "publisher": {"@type": "Organization", "name": "IA para todos"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "No sé nada de programación, ¿puedo ejecutar directamente lo que me da la IA?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes intentarlo, pero con precaución. Antes de ejecutar cualquier script, léelo con la ayuda de los comentarios y, si algo no entiendes, pregúntale a la IA qué hace esa parte concreta. Prueba siempre con archivos o datos de ejemplo, nunca con los originales, hasta que estés seguro de que hace lo que esperas."}}, {"@type": "Question", "name": "¿Qué hago si el código que me da tiene errores?", "acceptedAnswer": {"@type": "Answer", "text": "Copia el mensaje de error exacto y pégaselo a la IA con una pregunta como: 'Al ejecutar el código me aparece este error, ¿qué está fallando y cómo lo corrijo?' Suele ser suficiente para que identifique el problema. Si el error se repite o no se soluciona en dos o tres intentos, puede que el problema sea más estructural y valga la pena replantear el prompt desde el principio con más detalle."}}, {"@type": "Question", "name": "¿Importa mucho qué lenguaje pido si no sé cuál usar?", "acceptedAnswer": {"@type": "Answer", "text": "Para tareas cotidianas como mover archivos, procesar texto o automatizar cosas sencillas, Python es una opción habitual porque tiene buena documentación y es fácil de leer. Pero si ya tienes algo instalado o alguien de tu entorno usa otro lenguaje, tiene sentido pedirlo en ese. Lo más importante es que especifiques el entorno donde vas a ejecutarlo, porque eso puede cambiar bastante cómo tiene que estar escrito el código."}}]}</script>
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .guia { position: relative; z-index: 1; background: rgba(255, 255, 255, 0.96); color: #263238; border-radius: 12px; padding: 1.5rem; margin: 1.5rem 0; line-height: 1.65; box-shadow: 0 4px 12px rgba(33, 150, 243, 0.2); }
+    .guia h1 { margin-top: 0; color: var(--text); line-height: 1.25; }
+    .guia h2 { color: var(--text); margin-top: 2rem; }
+    .guia h3 { color: var(--text); margin-bottom: 0.3rem; }
+    .guia a { color: var(--link); }
+    .guia .migas, .guia .meta { color: var(--muted); font-size: 0.9rem; }
+    .guia .resumen { font-size: 1.1rem; background: #e3f2fd; border-left: 4px solid var(--accent); padding: 0.8rem 1rem; border-radius: 6px; }
+    .guia .bloque { white-space: pre-wrap; word-break: break-word; background: #f5f9ff; border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92rem; line-height: 1.5; margin: 0.5rem 0 1rem; }
+    .guia .prompt { background: #0d47a1; color: #ffffff; border-color: #0d47a1; }
+    .guia .copiar { padding: 0.5rem 0.9rem; border-radius: 8px; border: 1px solid var(--accent); background: #ffffff; color: var(--text); cursor: pointer; font-weight: 600; }
+    .guia .copiar:hover { background: #e3f2fd; }
+    .guia .nota { background: #fff8e1; border-left: 4px solid #ffb300; padding: 0.8rem 1rem; border-radius: 6px; margin: 1.5rem 0; }
+    .guia .mas-guias ul { padding-left: 1.2rem; }
+    .guia .mas-guias li { margin: 0.4rem 0; }
+  </style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPVZG4K6"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container">
+      <p class="tagline"><a href="/">IA para todos</a> — Noticias, tutoriales, apps y prompts, en tono casual.</p>
+      <nav class="nav">
+        <a href="/">Inicio</a>
+        <a href="/#guias">Guías</a>
+        <a href="/#noticias">Noticias</a>
+        <a href="/#tutoriales">Tutoriales</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="guia">
+      <p class="migas"><a href="/">Inicio</a> › <a href="/#guias">Guías de prompts</a></p>
+      <h1>Genera código con IA que puedas entender</h1>
+      <p class="meta">Actualizado el 4 de diciembre de 2026 · <span class="badge">Programación</span></p>
+      <p class="resumen">El prompt de partida es: &#x27;Escribe un código en [lenguaje] que haga [funcionalidad]. Incluye comentarios explicativos.&#x27; Funciona, pero solo si rellenas los huecos con suficiente contexto. Si pones &#x27;Python&#x27; y &#x27;organizar archivos&#x27; sin más detalle, el resultado puede ser demasiado genérico o no ajustarse a tu caso. Cuanto más específico seas, más posibilidades tienes de recibir algo que puedas usar, o al menos entender.</p>
+      <h2>Para quién es útil</h2>
+      <p>Para alguien que empieza a programar y quiere entender lo que genera la IA, o para personas no técnicas que necesitan un script sencillo para automatizar una tarea concreta en el trabajo o en casa.</p>
+      <h2>Cómo funciona</h2>
+      <h3>El prompt base y por qué funciona</h3>
+      <p>El prompt de partida, &#x27;Escribe un código en [lenguaje] que haga [funcionalidad]. Incluye comentarios explicativos&#x27;, tiene dos partes que trabajan juntas. La primera le da a la IA el idioma técnico que tiene que usar: Python, JavaScript, lo que sea. Sin eso, puede elegir cualquier lenguaje o mezclar varios. La segunda, los comentarios, le pide que explique qué hace cada parte del código en lenguaje humano. Si la quitas, es fácil que recibas código limpio pero opaco: funciona (o puede que sí), pero no tienes forma de saber por qué.</p>
+      <h3>Qué pasa si añades más contexto</h3>
+      <p>El prompt base es el mínimo. Si añades para qué vas a usar el código, qué nivel tienes y en qué entorno vas a ejecutarlo, el resultado suele ajustarse más a lo que necesitas. No es lo mismo pedir &#x27;código Python que renombre archivos&#x27; que pedir &#x27;código Python sencillo que renombre todos los archivos de una carpeta añadiendo la fecha de hoy al principio, para usarlo en Windows sin instalar nada extra&#x27;. El segundo da mucho menos margen a la interpretación.</p>
+      <h3>Pedir comentarios útiles, no de relleno</h3>
+      <p>Un error habitual es que la IA incluya comentarios que no explican nada: líneas como &#x27;este bucle recorre la lista&#x27; justo encima de un bucle que recorre una lista. Para evitarlo, puedes añadir al prompt algo como &#x27;explica por qué se hace cada cosa, no solo qué hace&#x27;. Eso puede ayudar a que los comentarios tengan más fondo, aunque no es una garantía: revisar si los comentarios son realmente útiles sigue siendo tu trabajo.</p>
+      <h3>Siempre prueba el código antes de usarlo</h3>
+      <p>Un asistente de IA puede generar código que tiene errores, que usa funciones obsoletas o que simplemente no hace lo que esperas. Esto pasa, y no es raro. Antes de ejecutar nada en un entorno real, pruébalo en un sitio donde no puedas romper nada importante: una carpeta de prueba, un archivo de datos de ejemplo, un entorno aislado. Si el código hace algo que no entiendes del todo, pídele a la IA que te explique esa parte en concreto antes de continuar.</p>
+      <h2>Ejemplo paso a paso</h2>
+      <p><strong>Situación:</strong> Marta trabaja en administración y cada semana descarga decenas de facturas en PDF con nombres aleatorios. Quiere un script de Python que mueva todos los PDF de una carpeta a subcarpetas organizadas por mes según la fecha de descarga del archivo.</p>
+      <p><strong>Lo que le pides a la IA:</strong></p>
+      <pre class="bloque">Escribe un código en Python que mueva todos los archivos PDF de una carpeta a subcarpetas organizadas por mes y año según la fecha de modificación de cada archivo. Incluye comentarios explicativos que expliquen por qué se hace cada cosa, no solo qué hace. El script tiene que ser sencillo, para alguien que no programa, y debe funcionar en Windows.</pre>
+      <p><strong>Qué suele devolver</strong> (ejemplo ilustrativo; el resultado real varía):</p>
+      <pre class="bloque">La IA puede devolver algo parecido a esto: un script con import os, shutil y datetime al principio, con un comentario que explica que os y shutil sirven para manejar archivos y carpetas, y datetime para trabajar con fechas. Luego una función que recorre los archivos de la carpeta, lee la fecha de modificación de cada PDF y construye el nombre de la subcarpeta (por ejemplo &#x27;2024-03&#x27;). Antes de mover el archivo, comprueba si esa subcarpeta existe y la crea si no. Cada bloque suele ir acompañado de un comentario que justifica la decisión, como por qué se usa shutil.move en lugar de os.rename. Al final, una o dos líneas para indicarle al script qué carpeta tiene que procesar.</pre>
+      <h2>El prompt listo para copiar</h2>
+      <div class="copiable">
+        <pre id="prompt-principal" class="bloque prompt">Escribe un código en [lenguaje] que haga [funcionalidad]. El código es para alguien con nivel [principiante / intermedio], que va a ejecutarlo en [Windows / Mac / Linux / entorno web]. Incluye comentarios que expliquen por qué se hace cada cosa, no solo qué hace. Si hay más de una forma de resolver algo, elige la más sencilla de entender. Avísame si el script necesita instalar algo extra.</pre>
+        <button type="button" class="copiar" data-target="prompt-principal">Copiar prompt</button>
+      </div>
+      <h2>Variantes para otros casos</h2>
+      <h3>Para aprender mientras lees el código</h3>
+      <div class="copiable">
+        <pre id="variante-1" class="bloque prompt">Escribe un código en [lenguaje] que haga [funcionalidad]. Después de cada bloque importante, añade un comentario breve que explique qué concepto de programación está usando (por ejemplo: bucle, condición, función). Estoy aprendiendo y quiero entender la lógica, no solo copiar el código.</pre>
+        <button type="button" class="copiar" data-target="variante-1">Copiar prompt</button>
+      </div>
+      <h3>Para pedir que te explique un código que ya tienes</h3>
+      <div class="copiable">
+        <pre id="variante-2" class="bloque prompt">Tengo este código en [lenguaje] y no entiendo bien qué hace cada parte. Añade comentarios explicativos línea a línea o por bloques, explicando por qué está escrito así, no solo qué hace. Si hay algo que se podría simplificar, dímelo también. [pega aquí el código]</pre>
+        <button type="button" class="copiar" data-target="variante-2">Copiar prompt</button>
+      </div>
+      <h3>Para un script muy concreto sin instalar nada</h3>
+      <div class="copiable">
+        <pre id="variante-3" class="bloque prompt">Escribe un script en [lenguaje] que haga [funcionalidad] usando solo la biblioteca estándar, sin dependencias externas. Incluye comentarios que expliquen para qué sirve cada parte. El entorno es [sistema operativo] y soy principiante.</pre>
+        <button type="button" class="copiar" data-target="variante-3">Copiar prompt</button>
+      </div>
+      <h2>Errores comunes</h2>
+      <ul>
+        <li>Poner una funcionalidad demasiado vaga, como &#x27;que gestione datos&#x27;, sin decir qué datos, de dónde vienen ni qué quieres hacer con ellos: así la IA inventa un caso de uso que puede no parecerse nada al tuyo.</li>
+        <li>Dar por bueno el código sin probarlo porque &#x27;tiene comentarios y parece correcto&#x27;: los comentarios pueden ser precisos y el código puede fallar igual, son dos cosas distintas.</li>
+        <li>Olvidar mencionar el sistema operativo o el entorno cuando importa: un script que funciona en Mac puede no funcionar en Windows tal como está.</li>
+        <li>Pedir un script muy largo de golpe en lugar de ir parte por parte: cuanto más complejo sea lo que pides de una sola vez, más posibilidades hay de que alguna parte no funcione o sea difícil de depurar.</li>
+      </ul>
+      <h2>Cuándo no usarlo</h2>
+      <p>Si el script va a tocar datos sensibles (información de clientes, datos médicos, archivos financieros), no lo ejecutes directamente en producción sin que alguien con conocimientos técnicos lo revise antes. La IA puede generar código que funciona en apariencia pero que tiene fallos de seguridad o borra datos sin advertirte. Tampoco es buena idea para código que va a correr en sistemas críticos o que otras personas van a usar sin supervisión. En esos casos, el código generado puede servirte como punto de partida o para entender cómo se hace algo, pero necesita revisión real.</p>
+      <aside class="nota"><strong>Mi experiencia:</strong> A mi me ha funcionado cuandote quedas sin ideas</aside>
+      <h2>Preguntas frecuentes</h2>
+      <h3>No sé nada de programación, ¿puedo ejecutar directamente lo que me da la IA?</h3>
+      <p>Puedes intentarlo, pero con precaución. Antes de ejecutar cualquier script, léelo con la ayuda de los comentarios y, si algo no entiendes, pregúntale a la IA qué hace esa parte concreta. Prueba siempre con archivos o datos de ejemplo, nunca con los originales, hasta que estés seguro de que hace lo que esperas.</p>
+      <h3>¿Qué hago si el código que me da tiene errores?</h3>
+      <p>Copia el mensaje de error exacto y pégaselo a la IA con una pregunta como: &#x27;Al ejecutar el código me aparece este error, ¿qué está fallando y cómo lo corrijo?&#x27; Suele ser suficiente para que identifique el problema. Si el error se repite o no se soluciona en dos o tres intentos, puede que el problema sea más estructural y valga la pena replantear el prompt desde el principio con más detalle.</p>
+      <h3>¿Importa mucho qué lenguaje pido si no sé cuál usar?</h3>
+      <p>Para tareas cotidianas como mover archivos, procesar texto o automatizar cosas sencillas, Python es una opción habitual porque tiene buena documentación y es fácil de leer. Pero si ya tienes algo instalado o alguien de tu entorno usa otro lenguaje, tiene sentido pedirlo en ese. Lo más importante es que especifiques el entorno donde vas a ejecutarlo, porque eso puede cambiar bastante cómo tiene que estar escrito el código.</p>
+      <!-- REL:START -->
+      <div class="mas-guias">
+        <h2>Más guías</h2>
+        <ul>
+          <li><a href="/prompts/explicar-conceptos-complejos-con-ia/">Explicar conceptos con IA: guía práctica</a> — Aprende a pedirle a la IA que explique conceptos difíciles desde cero con ejemplos concretos y comprueba que realmente lo has entendido.</li>
+          <li><a href="/prompts/traducir-textos-con-ia-manteniendo-el-tono/">Traducir textos con IA sin perder el tono</a> — Aprende a traducir textos con IA de forma que suenen naturales y conserven el estilo original, con prompts concretos y ejemplos reales.</li>
+          <li><a href="/prompts/ideas-de-contenido-con-ia/">Ideas de contenido con IA: más y mejores</a> — Aprende a generar ideas de contenido con IA para redes y blog con un prompt que va más allá de la lista genérica de siempre.</li>
+          <li><a href="/prompts/mejorar-emails-profesionales-con-ia/">Mejora tus emails con IA sin sonar a robot</a> — Aprende a mejorar emails con IA usando prompts concretos. Guía práctica para sonar profesional sin perder tu tono ni tardar más de 5 minutos.</li>
+        </ul>
+      </div>
+      <!-- REL:END -->
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>¿Tienes algo que contarme? Escríbeme a mi buzón:
+        <a href="mailto:cacharritos2002@gmail.com">cacharritos2002@gmail.com</a>
+      </p>
+      <p class="small">Hecho con cariño y café ☕️ — IA sin complicaciones.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.copiar').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var el = document.getElementById(b.dataset.target);
+        if (!el || !navigator.clipboard) return;
+        navigator.clipboard.writeText(el.textContent).then(function () {
+          var t = b.textContent;
+          b.textContent = '¡Copiado!';
+          setTimeout(function () { b.textContent = t; }, 1500);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
